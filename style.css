@@ -1,0 +1,12 @@
+.contenedor{
+    width: 300px;
+
+    /*Margin es la distancoia del borde hacia afuera */
+    /* 1,-Top, bottom 2.- Right, left */
+    margin: 50px auto;
+
+    /*Padding es la distancia del borde hacia adentro*/
+    /*Como es un solo valor, se aplica para top, botto, left y right*/
+    padding: 20px;
+    background-color: #ffffff;
+    }

@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Resultado</title>
+        <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    </head>
+    <body>
+ 
+        <div class="contenedor">
+
+            <h1>Resultado</h1>
+            <p>Numero ganador: {{ numero }}</p>
+            <h2>Ganancia: {{resultado}}</h2>
+            <a href="{{ url_for('index') }}">Volver</a>
+
+        </div>
+
+    </body>
+</html>
